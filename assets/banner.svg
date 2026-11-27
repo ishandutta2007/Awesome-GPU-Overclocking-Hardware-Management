@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070913" />
+      <stop offset="50%" stop-color="#0d1124" />
+      <stop offset="100%" stop-color="#060810" />
+    </linearGradient>
+
+    <!-- Neon Glow Accents -->
+    <linearGradient id="neonCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" />
+      <stop offset="100%" stop-color="#4facfe" />
+    </linearGradient>
+
+    <linearGradient id="neonOrange" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff0844" />
+      <stop offset="100%" stop-color="#ffb199" />
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" />
+      <stop offset="50%" stop-color="#7000ff" />
+      <stop offset="100%" stop-color="#ff007f" />
+    </linearGradient>
+
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255, 255, 255, 0.07)" />
+      <stop offset="100%" stop-color="rgba(255, 255, 255, 0.02)" />
+    </linearGradient>
+
+    <!-- Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    
+    <filter id="lightGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes pulseOrb {
+      0%, 100% { transform: scale(1); opacity: 0.35; }
+      50% { transform: scale(1.18); opacity: 0.65; }
+    }
+    @keyframes flowLine {
+      0% { stroke-dashoffset: 400; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes floatCard1 {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes floatCard2 {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(7px); }
+    }
+    @keyframes fanSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes shimmer {
+      0% { stop-color: #00f2fe; }
+      50% { stop-color: #ff007f; }
+      100% { stop-color: #00f2fe; }
+    }
+    .orb-cyan {
+      transform-origin: 200px 100px;
+      animation: pulseOrb 7s ease-in-out infinite;
+    }
+    .orb-magenta {
+      transform-origin: 1000px 320px;
+      animation: pulseOrb 9s ease-in-out infinite alternate;
+    }
+    .flow-wave {
+      stroke-dasharray: 20, 10;
+      animation: flowLine 15s linear infinite;
+    }
+    .card-anim-1 {
+      animation: floatCard1 5s ease-in-out infinite;
+    }
+    .card-anim-2 {
+      animation: floatCard2 6s ease-in-out infinite;
+    }
+    .fan-rot {
+      transform-origin: 1080px 100px;
+      animation: fanSpin 4s linear infinite;
+    }
+  </style>
+
+  <!-- Deep Tech Background -->
+  <rect width="1200" height="420" fill="url(#bgGrad)" />
+
+  <!-- Subtle Circuit / Matrix Grid -->
+  <g opacity="0.12" stroke="#4facfe" stroke-width="1">
+    <line x1="0" y1="70" x2="1200" y2="70" />
+    <line x1="0" y1="140" x2="1200" y2="140" />
+    <line x1="0" y1="210" x2="1200" y2="210" />
+    <line x1="0" y1="280" x2="1200" y2="280" />
+    <line x1="0" y1="350" x2="1200" y2="350" />
+    <line x1="150" y1="0" x2="150" y2="420" />
+    <line x1="300" y1="0" x2="300" y2="420" />
+    <line x1="450" y1="0" x2="450" y2="420" />
+    <line x1="600" y1="0" x2="600" y2="420" />
+    <line x1="750" y1="0" x2="750" y2="420" />
+    <line x1="900" y1="0" x2="900" y2="420" />
+    <line x1="1050" y1="0" x2="1050" y2="420" />
+  </g>
+
+  <!-- Dynamic Glowing Atmospheric Orbs (Behind text, unobtrusive) -->
+  <circle class="orb-cyan" cx="200" cy="100" r="140" fill="#00f2fe" filter="url(#glow)" />
+  <circle class="orb-magenta" cx="1020" cy="300" r="160" fill="#7000ff" filter="url(#glow)" />
+
+  <!-- Animated Frequency / Voltage Waveform (Telemetry Curve) -->
+  <path class="flow-wave" d="M 0,380 Q 250,330 450,370 T 800,340 T 1200,375" fill="none" stroke="url(#accentGrad)" stroke-width="3" opacity="0.4" />
+  <path class="flow-wave" d="M 0,395 Q 300,360 600,385 T 1200,365" fill="none" stroke="#00f2fe" stroke-width="1.5" opacity="0.3" style="animation-duration: 22s;" />
+
+  <!-- Dynamic Spinning GPU Fan Indicator (Top Right aesthetic) -->
+  <g class="fan-rot" opacity="0.25">
+    <circle cx="1080" cy="100" r="45" fill="none" stroke="#00f2fe" stroke-width="2" stroke-dasharray="8,6" />
+    <path d="M 1080,100 L 1080,60 A 40,40 0 0,1 1115,85 Z" fill="#4facfe" />
+    <path d="M 1080,100 L 1120,100 A 40,40 0 0,1 1095,135 Z" fill="#4facfe" />
+    <path d="M 1080,100 L 1080,140 A 40,40 0 0,1 1045,115 Z" fill="#4facfe" />
+    <path d="M 1080,100 L 1040,100 A 40,40 0 0,1 1065,65 Z" fill="#4facfe" />
+  </g>
+
+  <!-- Side Floating Diagnostic Badges / Cards (Right side) -->
+  <g class="card-anim-1" transform="translate(860, 80)">
+    <rect width="270" height="64" rx="14" fill="url(#cardGrad)" stroke="rgba(0, 242, 254, 0.3)" stroke-width="1.5" />
+    <circle cx="30" cy="32" r="12" fill="#00f2fe" opacity="0.2" />
+    <text x="30" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" text-anchor="middle" fill="#00f2fe">⚡</text>
+    <text x="56" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#ffffff">V/F Curve Tuning</text>
+    <text x="56" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#94a3b8">Undervolt • Clock Offset • Power Limit</text>
+  </g>
+
+  <g class="card-anim-2" transform="translate(890, 160)">
+    <rect width="250" height="64" rx="14" fill="url(#cardGrad)" stroke="rgba(255, 8, 68, 0.3)" stroke-width="1.5" />
+    <circle cx="30" cy="32" r="12" fill="#ff0844" opacity="0.2" />
+    <text x="30" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" text-anchor="middle" fill="#ff0844">🔥</text>
+    <text x="56" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Thermal &amp; Fan Curves</text>
+    <text x="56" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#94a3b8">Zero-RPM • Custom Hysteresis</text>
+  </g>
+
+  <g class="card-anim-1" transform="translate(840, 240)">
+    <rect width="280" height="64" rx="14" fill="url(#cardGrad)" stroke="rgba(112, 0, 255, 0.35)" stroke-width="1.5" />
+    <circle cx="30" cy="32" r="12" fill="#7000ff" opacity="0.2" />
+    <text x="30" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" text-anchor="middle" fill="#a855f7">📊</text>
+    <text x="56" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Real-Time Telemetry &amp; OSD</text>
+    <text x="56" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#94a3b8">RTSS • MangoHud • nvtop • LibreHW</text>
+  </g>
+
+  <!-- FOREGROUND CONTENT: Header, Titles, Pills (Clean, crisp, high contrast) -->
+  
+  <!-- Category Pill / Tag -->
+  <g transform="translate(80, 68)">
+    <rect width="280" height="30" rx="15" fill="rgba(0, 242, 254, 0.12)" stroke="#00f2fe" stroke-width="1" />
+    <circle cx="16" cy="15" r="4" fill="#00f2fe" />
+    <text x="28" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#00f2fe" letter-spacing="1.5">⚡ HARDWARE OPTIMIZATION</text>
+  </g>
+
+  <!-- Main Title -->
+  <text x="80" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="900" fill="#ffffff" letter-spacing="-0.5">
+    Awesome GPU Overclocking
+  </text>
+  <text x="80" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="900" fill="url(#accentGrad)" letter-spacing="-0.5">
+    &amp; Hardware Management
+  </text>
+
+  <!-- Subtitle -->
+  <text x="80" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="400" fill="#94a3b8">
+    Curated SaaS Platforms, V/F Curve Utilities, Telemetry Overlays &amp; Open-Source Tools
+  </text>
+
+  <!-- Feature Pills Footer -->
+  <g transform="translate(80, 280)">
+    <!-- Pill 1 -->
+    <rect x="0" y="0" width="145" height="34" rx="17" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(255, 255, 255, 0.15)" stroke-width="1" />
+    <text x="72" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">⚡ Overclocking</text>
+
+    <!-- Pill 2 -->
+    <rect x="155" y="0" width="135" height="34" rx="17" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(255, 255, 255, 0.15)" stroke-width="1" />
+    <text x="222" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">❄️ Undervolting</text>
+
+    <!-- Pill 3 -->
+    <rect x="300" y="0" width="155" height="34" rx="17" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(255, 255, 255, 0.15)" stroke-width="1" />
+    <text x="377" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">📊 OSD &amp; Telemetry</text>
+
+    <!-- Pill 4 -->
+    <rect x="465" y="0" width="145" height="34" rx="17" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(255, 255, 255, 0.15)" stroke-width="1" />
+    <text x="537" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">🌪️ Fan Controls</text>
+
+    <!-- Pill 5 -->
+    <rect x="620" y="0" width="155" height="34" rx="17" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(255, 255, 255, 0.15)" stroke-width="1" />
+    <text x="697" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">🔥 Stress Testing</text>
+  </g>
+</svg>
