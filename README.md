@@ -8,7 +8,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Aweoome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-GPU-Overclocking-Hardware-Management"><img src="https://img.shields.io/badge/Awesome-GPU--Overclocking-00f2fe?style=for-the-badge&logo=awesome" alt="Awesome List"/></a>
-  <a href="https://github.com/ishandutta2007/Awesome-GPU-Overclocking-Hardware-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-GPU-Overclocking-Hardware-Management?style=for-the-badge&color=white" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-GPU-Overclocking-Hardware-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-GPU-Overclocking-Hardware-Management?style=for-the-badge&color=white" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-GPU-Overclocking-Hardware-Management/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-GPU-Overclocking-Hardware-Management?style=for-the-badge&color=white" alt="GitHub forks" /></a>
   <a href="https://github.com/ishandutta2007"><img src="https://img.shields.io/github/followers/ishandutta2007?style=for-the-badge&color=white" alt="GitHub followers" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-GPU-Overclocking-Hardware-Management/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="License"/></a>
@@ -74,7 +74,7 @@ From a market concentration perspective, the sector is **moderately concentrated
 
 *Actively maintained open-source repositories for GPU overclocking, undervolting, hardware monitoring, fan control, and stress testing. Sorted in descending order by GitHub stargazers count.*
 
-| 📦 Repository | ⭐ Stars | ⚖️ License | 📝 Description |
+| 📦 Repository | ⭐ GitHub_Stars | ⚖️ License | 📝 Description |
 | :--- | :--- | :--- | :--- |
 | **[aristocratos/btop](https://github.com/aristocratos/btop)** | [![Stars](https://img.shields.io/github/stars/aristocratos/btop?style=social&color=white)](https://github.com/aristocratos/btop/stargazers) | `Apache-2.0` | Resource monitor that shows usage and stats for processor, memory, disks, network, and processes with native NVIDIA, AMD, and Intel GPU monitoring support. |
 | **[Rem0o/FanControl.Releases](https://github.com/Rem0o/FanControl.Releases)** | [![Stars](https://img.shields.io/github/stars/Rem0o/FanControl.Releases?style=social&color=white)](https://github.com/Rem0o/FanControl.Releases/stargazers) | `Custom Open` | Highly customizable fan control software for Windows with fine-grained GPU temperature triggers, mixed curves, and sensor integrations. |
