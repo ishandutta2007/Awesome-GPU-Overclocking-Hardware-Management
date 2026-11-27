@@ -5,11 +5,14 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Aweoome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-GPU-Overclocking-Hardware-Management"><img src="https://img.shields.io/badge/Awesome-GPU--Overclocking-00f2fe?style=for-the-badge&logo=awesome" alt="Awesome List"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-GPU-Overclocking-Hardware-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-GPU-Overclocking-Hardware-Management?style=for-the-badge&color=white" alt="GitHub stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-GPU-Overclocking-Hardware-Management/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-GPU-Overclocking-Hardware-Management?style=for-the-badge&color=white" alt="GitHub forks" /></a>
   <a href="https://github.com/ishandutta2007"><img src="https://img.shields.io/github/followers/ishandutta2007?style=for-the-badge&color=white" alt="GitHub followers" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-GPU-Overclocking-Hardware-Management/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="License"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 ---
@@ -35,6 +38,7 @@ Whether tuning NVIDIA RTX, AMD Radeon, or Intel Arc graphics cards for competiti
 - [💻 Open-Source GitHub Projects](#-open-source-github-projects)
 - [🛠️ How to Contribute](#️-how-to-contribute)
 - [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
 - [💖 Support & Thank You](#-support--thank-you)
 
 ---
@@ -114,6 +118,16 @@ Overclocking, overvolting, or modifying GPU voltage-frequency curves carries inh
 
 ---
 
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-GPU-Overclocking-Hardware-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-GPU-Overclocking-Hardware-Management&type=date&legend=top-left)
+
+---
+
 ## 💖 Support & Thank You
 
-If you find this repository helpful, consider giving it a ⭐ **Star** and sharing it with other PC builders, gamers, and hardware enthusiasts!
+Thank you for exploring this curated guide! If this project helped you optimize, undervolt, or monitor your GPU setup:
+
+- ⭐ **Star this repository** to help others discover it.
+- 🍴 **Fork and share** with fellow hardware enthusiasts, gamers, and PC builders.
+- ☕ **Buy me a coffee / Sponsor**: If you'd like to support ongoing curation and maintenance of this list, consider sponsoring via the **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)**! Every bit of support is deeply appreciated.
